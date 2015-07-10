@@ -49,9 +49,9 @@ The project add to the Victor library the class SuperImposition and Rotator. The
 In these two classes has been used the Eigen library. The principal reason is the reuse of the svg decomposition in the kabsch method and in general the utilities provided for the matrices manipulation.
 
 ### Features of the individual methods
-1. RMSD method returns the value of the rmsd after the application of the rotation returned from the kabsch method. Its returned values result to be agreed with the rmsd value returned by maxsub program of Fischer D. `1` ;
+1. RMSD method returns the value of the rmsd after the application of the rotation obtained from the kabsch method. The values returned by this method are in agreed with the rmsd values returned by maxsub program of Fischer D. `1`
 
-2. Maxsub method is implemented how describe in `2`. This method return a value really close to the value returned  from maxsub program of Fischer D. `1`. In particular the value is correct for a distance of 3.5 Angstron and has an error of the order of 10^(-2) for different distance;
+2. Maxsub method is implemented how described in `2`. This method gives back values really close to the values returned from maxsub program of Fischer D. `1`. In particular the values are correct for a distance of 3.5 Angstron and has an error of the order of 10^(-2) for different distances;
 
 3. Gdt method is implemented how describe in `3` ...
 
