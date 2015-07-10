@@ -8,11 +8,11 @@ Prepare your computer and installation
 To use PdbAlignment is necessary to download and install eigen library.
 To start to go on Eigen website and download the library. The program compile with the last version at this moment (3.2.5), but it probably will work also with the newer versions. So download eigen (in any one of the compressed formats) and decompress it on your computer. Note that for all the releases the name of the compressed eigen folder is different. In this example we used the released named "eigen-eigen-bdd17ee3b1b3".
 
-Open the terminal on the folder that has inside the decompress eigen folder. And type:
+Open the terminal on the folder that has inside the decompressed eigen folder. And type:
 
 `cd eigen-eigen-bdd17ee3b1b3`
 
-Now the procedere is different according to different needs.
+Now the procedure is different according to different needs.
 
 To install Eigen on your computer (this operation need root permission) use :
 
@@ -20,7 +20,7 @@ To install Eigen on your computer (this operation need root permission) use :
 
 `sudo cp -r Eigen /usr/include/eigen3`
 
-To only compile PdbAlignment use (in this example the folder "Victor-master" are placed in your home):
+To only compile PdbAlignment use (in this example the folder "Victor-master" is place in your home folder):
 
 `mkdir ~/Victor-master/Biopool/Sources/eigen3`
 
@@ -28,10 +28,10 @@ To only compile PdbAlignment use (in this example the folder "Victor-master" are
 
 After this operations Eigen 3.x is install.
 
-From here onwards the procedere to compile Victor is the same describe in [Victor wiki](http://protein.bio.unipd.it/victor/index.php/Main_Page).
+From here onwards the procedure, to compile Victor, is the same described in [Victor wiki](http://protein.bio.unipd.it/victor/index.php/Main_Page).
 
 ## Introduction
-This project provides four methods to describe the quality of the superimposition of two given proteins. The used metricts are:
+This project provides four methods to describe the quality of the superimposition of two given proteins. The used metrics are:
 
 1. RMSD;
 
@@ -41,12 +41,12 @@ This project provides four methods to describe the quality of the superimpositio
 
 4. TMScore.
 
-It give back also the best rototrasled structures found for every methods. Furthermore for Maxsub, GDT and TMScore is also returned the best range of amino acids corresponding to the best superimposition found.
+They give back also the best rototrasled structures found for every methods (in pdb format). Furthermore for Maxsub, GDT and TMScore is also returned the range of amino acids corresponding to the best superimposition found.
 
 ## Implementation details
-The project add to the Victor library the class SuperImpositor and Rotator. The first provide the code for calculate the four metricts and return the correct outputs. The second is only an abstract class. Its aim is to provide a general method to give back the best rototraslation that minimize the RMSD between two given sets. In particular the developed rotation method is the kabsch method, but having used an abstract class during the development, add a new method becames very easy.
+The project add to the Victor library the class SuperImposition and Rotator. The first provide the code for calculate the four metrics. The second is only an abstract class. Its aim is to provide a general method to give back the best rototraslation that minimize the RMSD between two given sets. In particular the developed rotation method is the kabsch method, but having used an abstract class during the development, add a new method becomes very easy.
 
-In these two classes has been used the Eigen library. The principal reason is the reuse of the svg decomposition in the kabsch method and in general the utilities provide for the matrix manipulation.
+In these two classes has been used the Eigen library. The principal reason is the reuse of the svg decomposition in the kabsch method and in general the utilities provided for the matrices manipulation.
 
 ### Features of the individual methods
 1. RMSD method returns the value of the rmsd after the application of the rotation returned from the kabsch method. Its returned values result to be agreed with the rmsd value returned by maxsub program of Fischer D. `1` ;
