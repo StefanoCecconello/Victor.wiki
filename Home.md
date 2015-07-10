@@ -61,8 +61,6 @@ About the error associated to the implementation it could consider acceptable. T
 
 Maxsub, GDT and TMScore have also an extra feature. PdbAlignment take in input only molecules with the same length, but the three methods take in also input a vector of couples. These couples represent an alignment of the amino acids of the two input molecules. So in the perspective of developing a new method that will take in input molecules with different length, the vector of couples may be regarded as the alignment of the two input molecules. At this moment the executable PdbAlignment uses like vector of couples an hard coded vector with all the ordered couples namely (1,1), (2,2), (3,3), ecc... So is considered the alignment one to one.
 
-dire che hanno la caratteristica extra di prendere coppie di numeri che sono un allineamento anche se il programma pdbalignment ignora questa caratteristica e da in input la lista (1,1) (2,2) ecc come da capitolato
-
 ## Tutorial
 
 ## Reference
@@ -81,6 +79,8 @@ TODO(spiegare cosa e stato implementato nel dettaglio. Dire che si e' usato eige
 TODO (spiegare come dare in input i vari parametri e come funzionano le lettere maiuscole, dire cosa da in output e come. Spiegare inoltre come devono essere gli input ossia uguali in sequenza e lunghezza)
 
 References:
+
+## References
 
 1) This program is downloadable from [http://fischerlab.cse.buffalo.edu/maxsub/](http://fischerlab.cse.buffalo.edu/maxsub/);
 
