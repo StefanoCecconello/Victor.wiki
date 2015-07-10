@@ -31,9 +31,13 @@ From here onwards the procedere to compile Victor is the same describe in [Victo
 
 ## Introduction
 This project provides four methods to describe the quality of the superimposition of two given proteins. The used metricts are:
+
 1. RMSD;
+
 2. Maxsub;
+
 3. GDT;
+
 4. TMScore.
 
 It give back also the best rototrasled structures found for every methods. Furthermore for Maxsub, GDT and TMScore is also returned the best range of amino acids corresponding to the best superimposition found.
