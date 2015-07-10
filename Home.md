@@ -5,26 +5,29 @@ The aim of this project is extend Victor library. The added function calculate t
 
 ## Prepare your computer and installation
 To use PdbAlignment is necessary to download and install eigen library.
-To start go on Eigen website and download the Eigen library. The program compile with the last version at this moment (3.2.5), but it probabily work also with the newer versions. Download eigen (in one o the compress format) and decompress it on your computer.
-Now open the terminal and from the folder that has inside the decompress eigen folder type in the terminal:
+To start go on Eigen website and download the Eigen library. The program compile with the last version at this moment (3.2.5), but it probabily work also with the newer versions. Download eigen (in one o the compress format) and decompress it on your computer. Note that, for all released, the name of the compressed eigen folder varies. In this example we used "eigen-eigen-bdd17ee3b1b3"
 
-cd eigen-eigen-bdd17ee3b1b3
+Open the terminal on the folder that has inside the decompress eigen folder. And type:
 
-N.B. The last part of the name of the folder is different for every relased.
-
+`cd eigen-eigen-bdd17ee3b1b3`
 
 Now the procedere is different according to different needs.
 
 To install Eigen on your computer (this operation need root permission) use :
 
-sudo mkdir /usr/include/eigen3
-sudo cp -r Eigen /usr/include/eigen3
+`sudo mkdir /usr/include/eigen3`
 
-To compilare PdbAlignment only use :
-N.B. in this example the folder victor are placed in your home.
+`sudo cp -r Eigen /usr/include/eigen3`
 
-mkdir ~/Victor-master/Biopool/Sources/eigen3
-cp -r Eigen ~/Victor-master/Biopool/Sources/eigen3/eigen3
+To only compile PdbAlignment use (in this example the folder victor are placed in your home):
+
+`mkdir ~/Victor-master/Biopool/Sources/eigen3`
+
+`cp -r Eigen ~/Victor-master/Biopool/Sources/eigen3/eigen3`
+
+After this operations Eigen 3.x is install on your computer.
+
+After this operation the procedere to compile Victor is the same describe in [Victor wiki](http://protein.bio.unipd.it/victor/index.php/Main_Page).
 
 
 TODO 
