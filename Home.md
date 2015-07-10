@@ -19,16 +19,28 @@ To install Eigen on your computer (this operation need root permission) use :
 
 `sudo cp -r Eigen /usr/include/eigen3`
 
-To only compile PdbAlignment use (in this example the folder victor are placed in your home):
+To only compile PdbAlignment use (in this example the folder "Victor-master" are placed in your home):
 
 `mkdir ~/Victor-master/Biopool/Sources/eigen3`
 
 `cp -r Eigen ~/Victor-master/Biopool/Sources/eigen3/eigen3`
 
-After this operations Eigen 3.x is install on your computer.
+After this operations Eigen 3.x is install.
 
-After this operation the procedere to compile Victor is the same describe in [Victor wiki](http://protein.bio.unipd.it/victor/index.php/Main_Page).
+From here onwards the procedere to compile Victor is the same describe in [Victor wiki](http://protein.bio.unipd.it/victor/index.php/Main_Page).
 
+## Introduction
+This project provides four methods to describe the quality of the superimposition of two given proteins. The used metricts are:
+1. RMSD;
+2. Maxsub;
+3. GDT;
+4. TMScore.
+
+It give back also the best rototrasled structures found for every methods. Furthermore for Maxsub, GDT and TMScore is also returned the best range of amino acids corresponding to the best superimposition found.
+
+## Tutorial
+
+## Reference
 
 TODO 
 prendi da riferimento la wiki della libreria che hanno fatto loro
