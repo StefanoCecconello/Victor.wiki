@@ -3,6 +3,30 @@
 ## The aim of the project
 The aim of this project is extend Victor library. The added function calculate the best superimposition of two molecules and various metrics for define the quality of the find superimposition. The rotation method implemented is the kabsch method. The final result is an executable file named "PdbAlignment".
 
+## Prepare your computer and installation
+To use PdbAlignment is necessary to download and install eigen library.
+To start go on Eigen website and download the Eigen library. The program compile with the last version at this moment (3.2.5), but it probabily work also with the newer versions. Download eigen (in one o the compress format) and decompress it on your computer.
+Now open the terminal and from the folder that has inside the decompress eigen folder type in the terminal:
+
+cd eigen-eigen-bdd17ee3b1b3
+
+N.B. The last part of the name of the folder is different for every relased.
+
+
+Now the procedere is different according to different needs.
+
+To install Eigen on your computer (this operation need root permission) use :
+
+sudo mkdir /usr/include/eigen3
+sudo cp -r Eigen /usr/include/eigen3
+
+To compilare PdbAlignment only use :
+N.B. in this example the folder victor are placed in your home.
+
+mkdir ~/Victor-master/Biopool/Sources/eigen3
+cp -r Eigen ~/Victor-master/Biopool/Sources/eigen3/eigen3
+
+
 TODO 
 prendi da riferimento la wiki della libreria che hanno fatto loro
 Deve essere un tutorial su cosa fa la tua app e su come farla usare agli altri
@@ -12,8 +36,6 @@ Magari anche esempi di output se servono
 ## Implementation details
 TODO(spiegare cosa e stato implementato nel dettaglio. Dire che si e' usato eigen nella versione lgpl come il metodo di rotazione, le 4 metriche e la loro percentuale di errore (con le motivazioni). Dire anche prima come sono strutturate le classi di rotator e derivati. Dire che i 3 metodi piu' complicati prendono in input la lista di coppie come extra al lavoro.
 
-## Prepare your computer
-TODO (spiegare come mettere eigen nel computer e come compilare)
 
 ## How to use PdbAlignment
 TODO (spiegare come dare in input i vari parametri e come funzionano le lettere maiuscole, dire cosa da in output e come. Spiegare inoltre come devono essere gli input ossia uguali in sequenza e lunghezza)
