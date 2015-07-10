@@ -41,7 +41,7 @@ This project provides four methods to describe the quality of the superimpositio
 
 4. TMScore.
 
-They give back also the best rototrasled structures found for every methods (in pdb format). Furthermore for Maxsub, GDT and TMScore is also returned the range of amino acids corresponding to the best superimposition found.
+They give back also the first molecule rototrasled and the second in the original position (in pdb format). Furthermore for Maxsub, GDT and TMScore is also returned the range of amino acids corresponding to the best superimposition found.
 
 ## Implementation details
 The project add to the Victor library the class SuperImposition and Rotator. The first provide the code for calculate the four metrics. The second is only an abstract class. Its aim is to provide a general method to give back the best rototraslation that minimize the RMSD between two given sets. In particular the developed rotation method is the kabsch method, but having used an abstract class during the development, add a new method becomes very easy.
@@ -49,13 +49,17 @@ The project add to the Victor library the class SuperImposition and Rotator. The
 In these two classes has been used the Eigen library. The principal reason is the reuse of the svg decomposition in the kabsch method and in general the utilities provided for the matrices manipulation.
 
 ### Features of the individual methods
-1. RMSD method returns the value of the rmsd after the application of the rotation obtained from the kabsch method. The values returned by this method are in agreed with the rmsd values returned by maxsub program of Fischer D. `1`
+1. RMSD method returns the value of the rmsd after the application of the rotation obtained from the kabsch method. The values returned by this method are in agreed with the rmsd values returned by maxsub program of Fischer D. `1`;
 
-2. Maxsub method is implemented how described in `2`. This method gives back values really close to the values returned from maxsub program of Fischer D. `1`. In particular the values are correct for a distance of 3.5 Angstron and has an error of the order of 10^(-2) for different distances;
+2. Maxsub method is implemented how described in `2`. This method gives back values really close to the values returned from maxsub program of Fischer D. `1`. In particular the values are correct for a distance of 3.5 Angstron and have an error of the order of 10^(-2) for different distances;
 
-3. Gdt method is implemented how describe in `3` ...
+3. Gdt method is implemented how describe in `3`. The error of this method is in the order of 10^(-2) comparing with the online program `4`. Moreover this method gives back more then one couples of molecules. In particular four couples, that is one for every research computed during its execution;
 
-Maxsub, GDT and TMScore have also some extra caratatteristics. The program how describe in
+4. TMScore method is implemented how describe in `5`. The error of this method is in the order of 10^(-2) comparing with the online program `4`;
+
+About the error associated to the implementation it could consider acceptable. This because, how described in `3`, there is not a standard way to implement this methods and every executable probably return different values.
+
+Maxsub, GDT and TMScore have also an extra feature. PdbAlignment take in input only molecules with the same length, but the three methods take in also input a vector of couples. These couples represent an alignment of the amino acids of the two input molecules. So in the perspective of developing a new method that will take in input molecules with different length, the vector of couples may be regarded as the alignment of the two input molecules. At this moment the executable PdbAlignment uses like vector of couples an hard coded vector with all the ordered couples namely (1,1), (2,2), (3,3), ecc... So is considered the alignment one to one.
 
 dire che hanno la caratteristica extra di prendere coppie di numeri che sono un allineamento anche se il programma pdbalignment ignora questa caratteristica e da in input la lista (1,1) (2,2) ecc come da capitolato
 
@@ -78,8 +82,12 @@ TODO (spiegare come dare in input i vari parametri e come funzionano le lettere 
 
 References:
 
-1) The program is downloadable from [http://fischerlab.cse.buffalo.edu/maxsub/](http://fischerlab.cse.buffalo.edu/maxsub/);
+1) This program is downloadable from [http://fischerlab.cse.buffalo.edu/maxsub/](http://fischerlab.cse.buffalo.edu/maxsub/);
 
-2) "MaxSub: an automated measure for the assessment of protein structure prediction quality", Siew N, Elofsson A, Rychlewski L, Fischer D.
+2) Siew N, Elofsson A, Rychlewski L, Fischer D., "MaxSub: an automated measure for the assessment of protein structure prediction quality";
 
-3) "ClusCo: clustering and comparison of protein models", Michal Jamroz and Andrzej Kolinski.
+3) Michal Jamroz and Andrzej Kolinski, "ClusCo: clustering and comparison of protein models";
+
+4) This program is usable on [http://zhanglab.ccmb.med.umich.edu/TM-score/](http://zhanglab.ccmb.med.umich.edu/TM-score/);
+
+5) Y. Zhang, J. Skolnick, "Scoring function for automated assessment of protein structure template quality".
