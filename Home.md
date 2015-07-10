@@ -47,6 +47,17 @@ The project add to the Victor library the class SuperImpositor and Rotator. The 
 
 In these two classes has been used the Eigen library. The principal reason is the reuse of the svg decomposition in the kabsch method and in general the utilities provide for the matrix manipulation.
 
+### Features of the individual methods
+1. RMSD method returns the value of the rmsd after the application of the rotation returned from the kabsch method. Its returned values result to be agreed with the rmsd value returned by maxsub program of Fischer D. `1` ;
+
+2. Maxsub method is implemented how describe in `2`. This method return a value really close to the value returned  from maxsub program of Fischer D. `1`. In particular the value is correct for a distance of 3.5 Angstron and has an error of the order of 10^(-2) for different distance;
+
+3. Gdt method is implemented how describe in `3` ...
+
+Maxsub, GDT and TMScore have also some extra caratatteristics. The program how describe in
+
+dire che hanno la caratteristica extra di prendere coppie di numeri che sono un allineamento anche se il programma pdbalignment ignora questa caratteristica e da in input la lista (1,1) (2,2) ecc come da capitolato
+
 ## Tutorial
 
 ## Reference
@@ -64,3 +75,10 @@ TODO(spiegare cosa e stato implementato nel dettaglio. Dire che si e' usato eige
 ## How to use PdbAlignment
 TODO (spiegare come dare in input i vari parametri e come funzionano le lettere maiuscole, dire cosa da in output e come. Spiegare inoltre come devono essere gli input ossia uguali in sequenza e lunghezza)
 
+References:
+
+1) The program is downloadable from [http://fischerlab.cse.buffalo.edu/maxsub/](http://fischerlab.cse.buffalo.edu/maxsub/);
+
+2) "MaxSub: an automated measure for the assessment of protein structure prediction quality", Siew N, Elofsson A, Rychlewski L, Fischer D.
+
+3) "ClusCo: clustering and comparison of protein models", Michal Jamroz and Andrzej Kolinski.
