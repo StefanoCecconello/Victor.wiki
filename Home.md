@@ -72,14 +72,41 @@ The parameter take in input from PdbAlignment are of four type:
 
 4. `-x`(optional), this parameter is associated with the rotation method. It is not mandatory because there is only one rotation method implemented and so the kabsch method has become the default method. However the name of the rotation method must to be typed after the parameter.
 
-In particular the outputfiles are as follows:
+In particular the output files are as follows:
 
 1. The pdb file are composed of two proteins: the first protein given in input rototraslated and the second protein in the original position. The name of the file is formed by the name of the method follow by the word "output";
 
 2. The file containing the range of amino acid has inside a list of couples. Note that only the amino acids of the best subset found are included, so the couples are ordered but could be some gaps inside the file. The name of the file is formed by the name of the method follow by the words "AlignmentOutput";
 
+### Pratical example
 
+The two protein are named:
+* "15C8_H_input.pdb";
+* "25C8_H_input.pdb".
 
+We want to get (printed in the terminal) the rmsd and maxsub values between the two proteins, but only the maxsub output files. So we type in the terminal (suppose PdbAlignment executable and pdb files are in the corrent folder):
+
+`./PdbAlignment -i 15C8_H_input.pdb 25C8_H_input.pdb -r -m -M`
+
+The output in the terminal is the follow:
+
+`The rmsd value is': 2.87163`
+
+`The maxsub value is: 0.855031`
+
+In the courrent folder are save two files named:
+* "maxsuboutput.pdb";
+
+* "maxsubAlignmentOutput";
+
+About the two file you can see in the follow images:
+
+* the two original protein (the first in yellow and the second in red);
+
+* the first protein rototrasled and the second in the original position. Note that now all the two protein are about in the position of the second protein.
+
+ 
+ 
 
 ## References
 
