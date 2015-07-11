@@ -72,13 +72,13 @@ The parameter take in input from PdbAlignment are of four type:
 
 4. `-x`(optional), this parameter is associated with the rotation method. It is not mandatory because there is only one rotation method implemented and so the kabsch method has become the default method. However the name of the rotation method must to be typed after the parameter.
 
-TODO (spiegare come dare in input i vari parametri e come funzionano le lettere maiuscole, dire cosa da in output e come. Spiegare inoltre come devono essere gli input ossia uguali in sequenza e lunghezza)
+In particular the outputfiles are as follows:
 
-TODO 
-ok prendi da riferimento la wiki della libreria che hanno fatto loro
-Deve essere un tutorial su cosa fa la tua app e su come farla usare agli altri
-Quindi qualche riga di descrizione e codice c++ di esempio
-Magari anche esempi di output se servono
+1. The pdb file are composed of two proteins: the first protein given in input rototraslated and the second protein in the original position. The name of the file is formed by the name of the method follow by the word "output";
+
+2. The file containing the range of amino acid has inside a list of couples. Note that only the amino acids of the best subset found are included, so the couples are ordered but could be some gaps inside the file. The name of the file is formed by the name of the method follow by the words "AlignmentOutput";
+
+
 
 
 ## References
