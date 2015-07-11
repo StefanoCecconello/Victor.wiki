@@ -105,8 +105,13 @@ About the two file you can see in the follow images:
 
 * the first protein rototrasled and the second in the original position. Note that now all the two protein are about in the position of the second protein.
 
+
+![Original proteins output](https://raw.githubusercontent.com/wiki/StefanoCecconello/Victor/Originals.png)
+
+![Program output](https://raw.githubusercontent.com/wiki/StefanoCecconello/Victor/programOutput.png)
+
  
- 
+## Bugs found
 
 ## References
 
