@@ -62,14 +62,15 @@ About the error associated to the implementation it could consider acceptable. T
 Maxsub, GDT and TMScore have also an extra feature. PdbAlignment take in input only molecules with the same length, but the three methods take in also input a vector of couples. These couples represent an alignment of the amino acids of the two input molecules. So in the perspective of developing a new method that will take in input molecules with different length, the vector of couples may be regarded as the alignment of the two input molecules. At this moment the executable PdbAlignment uses like vector of couples an hard coded vector with all the ordered couples namely (1,1), (2,2), (3,3), ecc... So is considered the alignment one to one.
 
 ## Tutorial
-The parameter take in input from PdbAlignment are of three type:
+The parameter take in input from PdbAlignment are of four type:
+
 1. `-i` (mandatory), this parameter recognises the input files. You must enter the paths of two pdb files after this parameter;
 
-2. `-r,-m,-g,-t` (at least one between parameters `2` and `3` mandatory), these parameters correspond to the four methods implemented. You can type one or more of these lecters and in the terminal it will be printed the value for the related metrics. Also in the corrent directory it will be save the output pdbfile and (for the last three methos) the range of amino acid corresponding to the best superimposition.
+2. `-r,-m,-g,-t` (at least one between parameters `2` and `3` mandatory), these parameters correspond to the four methods implemented. You can type one or more of these letters and in the terminal it will be printed the value for the related metrics. Moreover in the current directory it will be saved the output pdb file and (for the last three methods) the range of amino acid corresponding to the best superimposition;
 
-3. `-R,-M,-G,-T` (at least one between parameters `2` and `3` mandatory), these parameters correspond to the four methods implemented. Using this capitals lecters the calculations performed are the same of small lecters, but there is no outputs in the terminal. Also if you use a combination of small letters and capitals lecters, then in the corrent folder only the files associated to the capitals lecters are save.
+3. `-R,-M,-G,-T` (at least one between parameters `2` and `3` mandatory), these parameters correspond to the four methods implemented. Using these capitals letters the calculations performed are the same of small letters, but there is no outputs in the terminal. Moreover if you use a combination of small letters and capitals letters, then in the current folder only the files associated to the capitals letters are saved;
 
-4. `-x` 
+4. `-x`(optional), this parameter is associated with the rotation method. It is not mandatory because there is only one rotation method implemented and so the kabsch method has become the default method. However the name of the rotation method must to be typed after the parameter.
 
 TODO (spiegare come dare in input i vari parametri e come funzionano le lettere maiuscole, dire cosa da in output e come. Spiegare inoltre come devono essere gli input ossia uguali in sequenza e lunghezza)
 
