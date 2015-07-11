@@ -65,9 +65,11 @@ Maxsub, GDT and TMScore have also an extra feature. PdbAlignment take in input o
 The parameter take in input from PdbAlignment are of three type:
 1. `-i` (mandatory), this parameter recognises the input files. You must enter the paths of two pdb files after this parameter;
 
-2. `-r,-m,-g,-t` (at least one between parameters `2` and `3` mandatory)
+2. `-r,-m,-g,-t` (at least one between parameters `2` and `3` mandatory), these parameters correspond to the four methods implemented. You can type one or more of these lecters and in the terminal it will be printed the value for the related metrics. Also in the corrent directory it will be save the output pdbfile and (for the last three methos) the range of amino acid corresponding to the best superimposition.
 
-3. `-R,-M,-G,-T` (at least one between parameters `2` and `3` mandatory)
+3. `-R,-M,-G,-T` (at least one between parameters `2` and `3` mandatory), these parameters correspond to the four methods implemented. Using this capitals lecters the calculations performed are the same of small lecters, but there is no outputs in the terminal. Also if you use a combination of small letters and capitals lecters, then in the corrent folder only the files associated to the capitals lecters are save.
+
+4. `-x` 
 
 TODO (spiegare come dare in input i vari parametri e come funzionano le lettere maiuscole, dire cosa da in output e come. Spiegare inoltre come devono essere gli input ossia uguali in sequenza e lunghezza)
 
