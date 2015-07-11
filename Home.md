@@ -62,32 +62,30 @@ About the error associated to the implementation it could consider acceptable. T
 Maxsub, GDT and TMScore have also an extra feature. PdbAlignment take in input only molecules with the same length, but the three methods take in also input a vector of couples. These couples represent an alignment of the amino acids of the two input molecules. So in the perspective of developing a new method that will take in input molecules with different length, the vector of couples may be regarded as the alignment of the two input molecules. At this moment the executable PdbAlignment uses like vector of couples an hard coded vector with all the ordered couples namely (1,1), (2,2), (3,3), ecc... So is considered the alignment one to one.
 
 ## Tutorial
+The parameter take in input from PdbAlignment are of three type:
+1. `-i` (mandatory), this parameter recognises the input files. You must enter the paths of two pdb files after this parameter;
 
-## Reference
+2. `-r,-m,-g,-t` (at least one between parameters `2` and `3` mandatory)
+
+3. `-R,-M,-G,-T` (at least one between parameters `2` and `3` mandatory)
+
+TODO (spiegare come dare in input i vari parametri e come funzionano le lettere maiuscole, dire cosa da in output e come. Spiegare inoltre come devono essere gli input ossia uguali in sequenza e lunghezza)
 
 TODO 
-prendi da riferimento la wiki della libreria che hanno fatto loro
+ok prendi da riferimento la wiki della libreria che hanno fatto loro
 Deve essere un tutorial su cosa fa la tua app e su come farla usare agli altri
 Quindi qualche riga di descrizione e codice c++ di esempio
 Magari anche esempi di output se servono
 
-## Implementation details
-TODO(spiegare cosa e stato implementato nel dettaglio. Dire che si e' usato eigen nella versione lgpl come il metodo di rotazione, le 4 metriche e la loro percentuale di errore (con le motivazioni). Dire anche prima come sono strutturate le classi di rotator e derivati. Dire che i 3 metodi piu' complicati prendono in input la lista di coppie come extra al lavoro.
-
-
-## How to use PdbAlignment
-TODO (spiegare come dare in input i vari parametri e come funzionano le lettere maiuscole, dire cosa da in output e come. Spiegare inoltre come devono essere gli input ossia uguali in sequenza e lunghezza)
-
-References:
 
 ## References
 
-1) This program is downloadable from [http://fischerlab.cse.buffalo.edu/maxsub/](http://fischerlab.cse.buffalo.edu/maxsub/);
+1. This program is downloadable from [http://fischerlab.cse.buffalo.edu/maxsub/](http://fischerlab.cse.buffalo.edu/maxsub/);
 
-2) Siew N, Elofsson A, Rychlewski L, Fischer D., "MaxSub: an automated measure for the assessment of protein structure prediction quality";
+2. Siew N, Elofsson A, Rychlewski L, Fischer D., "MaxSub: an automated measure for the assessment of protein structure prediction quality";
 
-3) Michal Jamroz and Andrzej Kolinski, "ClusCo: clustering and comparison of protein models";
+3. Michal Jamroz and Andrzej Kolinski, "ClusCo: clustering and comparison of protein models";
 
-4) This program is usable on [http://zhanglab.ccmb.med.umich.edu/TM-score/](http://zhanglab.ccmb.med.umich.edu/TM-score/);
+4. This program is usable on [http://zhanglab.ccmb.med.umich.edu/TM-score/](http://zhanglab.ccmb.med.umich.edu/TM-score/);
 
-5) Y. Zhang, J. Skolnick, "Scoring function for automated assessment of protein structure template quality".
+5. Y. Zhang, J. Skolnick, "Scoring function for automated assessment of protein structure template quality".
