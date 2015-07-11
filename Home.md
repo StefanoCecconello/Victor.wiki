@@ -80,11 +80,11 @@ In particular the output files are as follows:
 
 ### Pratical example
 
-The two protein are named:
+The two protein are called:
 * "15C8_H_input.pdb";
 * "25C8_H_input.pdb".
 
-We want to get (printed in the terminal) the rmsd and maxsub values between the two proteins, but only the maxsub output files. So we type in the terminal (suppose PdbAlignment executable and pdb files are in the corrent folder):
+We want to get (printed in the terminal) the rmsd and maxsub values between the two proteins, but only the maxsub output files. So we type in the terminal (supposed PdbAlignment executable and pdb files are in the current folder):
 
 `./PdbAlignment -i 15C8_H_input.pdb 25C8_H_input.pdb -r -m -M`
 
@@ -94,14 +94,14 @@ The output in the terminal is the follow:
 
 `The maxsub value is: 0.855031`
 
-In the courrent folder are save two files named:
+In the current folder are saved two files named:
 * "maxsuboutput.pdb";
 
 * "maxsubAlignmentOutput";
 
-About the two file you can see in the follow images:
+About the two file you can see in the following images:
 
-* the two original protein (the first in yellow and the second in red);
+* the two originals proteins (the first in yellow and the second in red);
 
 * the first protein rototrasled and the second in the original position. Note that now all the two protein are about in the position of the second protein.
 
