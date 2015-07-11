@@ -111,7 +111,16 @@ About the two file you can see in the follow images:
 ![Program output](https://raw.githubusercontent.com/wiki/StefanoCecconello/Victor/programOutput.png)
 
  
-## Bugs found
+## Possible bugs found
+This is a list of possible bugs found in Victor:
+
+* The methods Spacer::getAmino() and Group::giveAtoms() cannot be call two times on the same object. If two calls are done all the coordinates of the spacer are wrongly modify;
+
+* The methods Spacer::setRot(r) and Spacer::addRot(r) teorically applies a rotation to the spacer of invocation. But in the code of these methods only the first amino acid is rotated;
+
+* Using the option noConnection of PdbLoader set on false, the output pdb file is wrong. This probably happend when the parameter Atom::trans is modified using the method Atom::setCoords. Moreover the problem is probably correlated to the use of Atom::setCoords with cyclic amino acids;
+
+* Using the option noConnection of PdbLoader set on true, the output pdb file is wrong. This problem happend every time and only done the read and the save of a pdb file. Some atoms are wrong in coordinates. This is probably related to the incorrect use of the methods AminoAcid& Spacer::getAmino(unsigned int n) and const AminoAcid& Spacer::getAmino(unsigned int n) const.
 
 ## References
 
