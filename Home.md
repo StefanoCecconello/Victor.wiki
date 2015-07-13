@@ -47,6 +47,8 @@ The project add to the Victor library the class SuperImposition and Rotator. The
 
 In these two classes has been used the Eigen library. The principal reason is the reuse of the svg decomposition in the kabsch method and in general the utilities provided for the matrices manipulation.
 
+About the tests, the PdbAlignment output values have been tested with the output values of the programs `1` and `4`. These have been wrote by the autors of the papers where the four methods are defined. About the input of the tests have been used two proteins taken from [CASP11 predictions](http://predictioncenter.org/download_area/CASP11/predictions/). These molecules have been choosen because the proposed input files "15C8_H_input.pdb" and  "25C8_H_input.pdb" are read by the class PdbLoader in a different way from the programs `1` and `4`(some amino acids are ignored). Practically there is no visible difference in the rototrasled molecules, but the little difference in output values could have distort the tests.
+
 ### Features of the individual methods
 1. RMSD method returns the value of the rmsd after the application of the rotation obtained from the kabsch method. The values returned by this method are in agreed with the rmsd values returned by maxsub program of Fischer D. `1`;
 
@@ -119,7 +121,7 @@ This is a list of possible bugs found in Victor:
 
 * Using the option noConnection of PdbLoader set on false, the output pdb file is wrong. This probably happend when the parameter Atom::trans is modified using the method Atom::setCoords. Moreover the problem is probably correlated to the use of Atom::setCoords with cyclic amino acids;
 
-* Using the option noConnection of PdbLoader set on true, the output pdb file is wrong. This problem happend every time and only done the read and the save of a pdb file. Some atoms are wrong in coordinates. This is probably related to the incorrect use of the methods AminoAcid& Spacer::getAmino(unsigned int n) and const AminoAcid& Spacer::getAmino(unsigned int n) const.
+* Using the option noConnection of PdbLoader set on true, the output pdb file is wrong. This problem happend whenever PdbLoader is used and simply doing the read and the save of a pdb file. what happens is that some atoms have wrong coordinates. This is probably related to the incorrect use of the methods AminoAcid& Spacer::getAmino(unsigned int n) and const AminoAcid& Spacer::getAmino(unsigned int n) const in the PdbLoader procedure. Also note that if some amino acids have a wrong position, using PdbAlignment, this is due to this error in the PdbLoader of the library.
 
 ## References
 
