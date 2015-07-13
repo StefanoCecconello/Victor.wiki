@@ -4,7 +4,6 @@
 The aim of this project is to extend Victor library. The added function calculate the best superimposition of two molecules and various metrics for define the quality of the find superimposition. The rotation method implemented is the kabsch method. The final result is an executable file named "PdbAlignment".
 
 ## Prepare your computer and installation
-Prepare your computer and installation
 To use PdbAlignment is necessary to download and install eigen library.
 To start to go on Eigen website and download the library. The program compile with the last version at this moment (3.2.5), but it probably will work also with the newer versions. So download eigen (in any one of the compressed formats) and decompress it on your computer. Note that for all the releases the name of the compressed eigen folder is different. In this example we used the released named "eigen-eigen-bdd17ee3b1b3".
 
