@@ -77,7 +77,7 @@ In particular the output files are as follows:
 
 1. The pdb file are composed of two proteins: the first protein given in input rototraslated and the second protein in the original position. The name of the file is formed by the name of the method follow by the word "output";
 
-2. The file containing the range of amino acid has inside a list of couples. Note that only the amino acids of the best subset found are included, so the couples are ordered but could be some gaps inside the file. The name of the file is formed by the name of the method follow by the words "AlignmentOutput";
+2. The file containing the range of amino acids with inside a list of couples. Note that only the amino acids of the best subset found are included, so the couples are ordered but, correctly, there may be some gaps inside the file, due to the amino acids not included in the best subset. The name of the file is formed by the name of the method followed by the words "Alignment Output";
 
 ### Pratical example
 
