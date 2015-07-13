@@ -1,4 +1,4 @@
-# Alignment project
+# Structural alignment project
 
 ## The aim of the project
 The aim of this project is to extend Victor library. The added function calculate the best superimposition of two molecules and various metrics for define the quality of the find superimposition. The rotation method implemented is the kabsch method. The final result is an executable file named "PdbAlignment".
