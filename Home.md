@@ -104,7 +104,7 @@ About the two file you can see in the following images:
 
 * the two originals proteins (the first in green and the second in light blue);
 
-* the first protein rototrasled and the second in the original position. Note that now all the two protein are about in the position of the second protein.
+* the first protein rototrasled and the second in the original position. Note that now all the two proteins are about in the position of the second protein.
 
 
 ![Original proteins output](https://raw.githubusercontent.com/wiki/StefanoCecconello/Victor/Originals.png)
