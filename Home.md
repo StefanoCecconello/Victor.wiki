@@ -5,7 +5,7 @@ The aim of this project is to extend Victor library. The added function calculat
 
 ## Prepare your computer and installation
 To use PdbAlignment is necessary to download and install eigen library.
-To start to go on [Eigen website](http://eigen.tuxfamily.org/index.php?title=Main_Page) and download the library. The program compile with the last version at this moment (3.2.5), but it probably will work also with the newer versions. So download eigen (in any one of the compressed formats) and decompress it on your computer. Note that for all the releases the name of the compressed eigen folder is different. In this example we used the released named "eigen-eigen-bdd17ee3b1b3".
+To start to go on [Eigen website](http://eigen.tuxfamily.org/index.php?title=Main_Page) and download the library. The program compile with the last version at this moment (3.2.5), but it probably will work also with the newer versions (see the note `6` for the GPL version). So download eigen (in any one of the compressed formats) and decompress it on your computer. Note that for all the releases the name of the compressed eigen folder is different. In this example we used the released named "eigen-eigen-bdd17ee3b1b3".
 
 Open the terminal on the folder that has inside the decompressed eigen folder. And type:
 
@@ -133,4 +133,6 @@ This is a list of possible bugs found in Victor:
 
 4. This program is usable on [http://zhanglab.ccmb.med.umich.edu/TM-score/](http://zhanglab.ccmb.med.umich.edu/TM-score/);
 
-5. Y. Zhang, J. Skolnick, "Scoring function for automated assessment of protein structure template quality".
+5. Y. Zhang, J. Skolnick, "Scoring function for automated assessment of protein structure template quality";
+
+6. For a version of Eigen with a GPL licenze go to the page [http://eigen.tuxfamily.org/index.php?title=Special%3AAllPages&from&to&namespace=100](http://eigen.tuxfamily.org/index.php?title=Special%3AAllPages&from&to&namespace=100) and download a version previous of 3.1.1, the project has been tested with eigen 3.0.6.
